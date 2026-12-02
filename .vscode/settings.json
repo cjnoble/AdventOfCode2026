@@ -1,7 +1,7 @@
 {
     "python.terminal.useEnvFile": true,
-    "chat.disableAIFeatures": false,
-    "github.copilot.enable": false,
+    "chat.disableAIFeatures": true,
+    "github.copilot.enable": {"*": false},
     "python.testing.unittestArgs": [
         "-v",
         "-s",
